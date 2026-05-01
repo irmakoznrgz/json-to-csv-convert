@@ -1,0 +1,9 @@
+venv/
+.env
+data/
+*.csv
+*.json
+__pycache__/
+*.py[cod]
+*$py.class
+
