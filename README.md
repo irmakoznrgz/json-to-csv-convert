@@ -18,7 +18,7 @@ A lightweight and robust Command Line Interface (CLI) tool that safely converts 
    git clone [https://github.com/irmakoznrgz/json-to-csv-convert.git](https://github.com/irmakoznrgz/json-to-csv-convert.git)
 
 2. Navigate to the project directory:
-   cd YOUR-REPO-NAME
+   cd json-to-csv-convert
 
 3. Create a virtual environment and activate it:
    python -m venv venv
